@@ -11,8 +11,8 @@ selects the single bid that best meets them — the award is accepted only when 
 The chosen index is the consensus output.
 
 - **Network:** GenLayer Bradbury (chain `4221`)
-- **Contract address:** `DEPLOY_PENDING`
-- **Explorer:** https://explorer-bradbury.genlayer.com/contract/DEPLOY_PENDING
+- **Contract address:** `0x3E9091E409Da2e4b5C6e68E1edb08d6e17F15943`
+- **Explorer:** https://explorer-bradbury.genlayer.com/contract/0x3E9091E409Da2e4b5C6e68E1edb08d6e17F15943
 
 ---
 
@@ -74,5 +74,5 @@ and that the finalized winning index lands within the valid range `[0, len(bids)
 genlayer deploy --contract contracts/bid_award.py
 ```
 
-After deployment, replace the `DEPLOY_PENDING` placeholders (here and in `.env.example`) with the deployed
+After deployment, replace the `0x3E9091E409Da2e4b5C6e68E1edb08d6e17F15943` placeholders (here and in `.env.example`) with the deployed
 contract address.
